@@ -1,7 +1,7 @@
 <h2 align="center">Hi 👋, I'm Pedro</h2>
-<h3 align="center">A fullstack dev and software engineering student</h3>
+<h3 align="center">A fullstack dev and software engineer</h3>
 
-- 🔭 I’m currently working with Angular and Python.
+- 🔭 I’m currently working with C# and Angular.
 - 📫 How to reach me: abreu@duck.com
 
 #### Languages, Tools and Frameworks
